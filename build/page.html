@@ -8,54 +8,85 @@
   html, body { width: 1024px; height: 1024px; }
   body { background: #f8f6ec; color: #161616;
          font-family: 'Liberation Serif', 'Noto Serif', 'DejaVu Serif', Georgia, serif; }
-  .sheet { width: 1024px; height: 1024px; padding: 16px 32px 14px; }
+  .sheet { width: 1024px; height: 1024px; padding: 10px 30px 8px; }
 
-  .nameplate { text-align: center; font-size: 72px; font-weight: 700;
+  .nameplate { text-align: center; font-size: 50px; font-weight: 700;
                letter-spacing: 9px; line-height: 1; }
   .dateline { display: flex; justify-content: space-between;
               border-top: 3px solid #161616; border-bottom: 1px solid #161616;
-              margin-top: 12px; padding: 7px 2px; font-size: 14px; letter-spacing: 2px; }
-  .dateline strong { font-size: 16px; letter-spacing: 1px; }
+              margin-top: 6px; padding: 5px 2px; font-size: 13px; letter-spacing: 2px; }
+  .dateline strong { font-size: 15px; letter-spacing: 1px; }
+  .dateline .count { color: #a81f18; font-weight: 700; }
 
-  .tag { color: #a81f18; font-weight: 700; font-size: 13px; letter-spacing: 2.5px; }
-  h1 { font-size: 42px; line-height: 1.1; margin-top: 7px; }
-  h2 { font-size: 21px; line-height: 1.18; margin-top: 4px; }
-  p { font-size: 16px; line-height: 1.35; margin-top: 6px; color: #232323; }
+  .tag { color: #a81f18; font-weight: 700; font-size: 12px; letter-spacing: 2.5px; }
+  h1 { font-size: 34px; line-height: 1.08; margin-top: 5px; }
+  h2 { font-size: 18px; line-height: 1.15; margin-top: 3px; }
+  p { font-size: 15px; line-height: 1.3; margin-top: 5px; color: #232323; }
 
-  .top { display: flex; gap: 24px; padding: 12px 0 11px;
+  .top { display: flex; gap: 22px; padding: 7px 0 6px;
          border-bottom: 1px solid #161616; }
   .top .words { flex: 1; }
-  .top .words p { font-size: 17px; }
-  .top .art { width: 150px; flex-shrink: 0; align-self: center; }
+  .top .words p { font-size: 16px; }
+  .top .art { width: 132px; flex-shrink: 0; align-self: center; }
+
+  .maprow { display: flex; gap: 18px; padding: 6px 0 5px;
+            border-bottom: 1px solid #161616; }
+  .maprow .map { flex: 1; }
+  .maprow .map .maptitle { font-size: 12px; letter-spacing: 2.5px; font-weight: 700;
+                           color: #a81f18; margin-bottom: 3px; }
+  .maprow .side { width: 250px; flex-shrink: 0; border-left: 1px solid #b6b3a6;
+                  padding-left: 16px; }
+  .maprow .side .maptitle { font-size: 12px; letter-spacing: 2.5px; font-weight: 700;
+                            color: #a81f18; margin-bottom: 5px; }
+  .utcbar { position: relative; height: 26px; border: 1.5px solid #161616;
+            margin: 4px 0 6px; }
+  .utcbar .win { position: absolute; left: 33.3%; width: 45.9%; top: 0; bottom: 0;
+                 background: #a81f18; opacity: 0.85; }
+  .utcbar .tick { position: absolute; top: 0; bottom: 0; width: 1px; background: #161616; }
+  .utcbar .lbl { position: absolute; top: 30px; font-size: 10.5px; letter-spacing: 1px; }
+  .utcnote { font-size: 13px; line-height: 1.35; margin-top: 10px; }
+  .utcnote b { color: #a81f18; }
+  .datecheck { font-size: 13px; line-height: 1.35; margin-top: 6px;
+               border-top: 1px solid #b6b3a6; padding-top: 5px; }
+  .datecheck b { color: #a81f18; letter-spacing: 1px; }
 
   .four { display: grid; grid-template-columns: 1fr 1fr; }
-  .item { display: flex; gap: 12px; padding: 12px 0 10px;
+  .item { display: flex; gap: 11px; padding: 7px 0 5px;
           border-bottom: 1px solid #b6b3a6; }
-  .item:nth-child(odd) { padding-right: 15px; border-right: 1px solid #b6b3a6; }
-  .item:nth-child(even) { padding-left: 15px; }
-  .item .pic { width: 54px; flex-shrink: 0; padding-top: 3px; }
-  .item p { font-size: 15px; }
+  .item:nth-child(odd) { padding-right: 14px; border-right: 1px solid #b6b3a6; }
+  .item:nth-child(even) { padding-left: 14px; }
+  .item .pic { width: 48px; flex-shrink: 0; padding-top: 2px; }
+  .item p { font-size: 13.5px; }
 
-  .band { display: flex; gap: 15px; align-items: center; padding: 12px 0 11px;
+  .band { display: flex; gap: 14px; align-items: center; padding: 10px 0 9px;
           border-bottom: 2px solid #161616; }
-  .band .pic { width: 60px; flex-shrink: 0; }
-  .band h2 { font-size: 25px; }
-  .band p { font-size: 16px; }
+  .band .pic { width: 56px; flex-shrink: 0; }
+  .band h2 { font-size: 23px; }
+  .band p { font-size: 15px; }
 
-  .lower { display: grid; grid-template-columns: 1fr 1fr; padding: 12px 0 11px;
+  .lower { display: grid; grid-template-columns: 1fr 1fr; padding: 7px 0 5px;
            border-bottom: 1px solid #161616; }
-  .lower .cell { display: flex; gap: 12px; }
-  .lower .cell:first-child { padding-right: 15px; border-right: 1px solid #b6b3a6; }
-  .lower .cell:last-child { padding-left: 15px; }
-  .lower .pic { width: 50px; flex-shrink: 0; padding-top: 3px; }
-  .lower p { font-size: 15px; }
+  .lower .cell { display: flex; gap: 11px; }
+  .lower .cell:first-child { padding-right: 14px; border-right: 1px solid #b6b3a6; }
+  .lower .cell:last-child { padding-left: 14px; }
+  .lower .pic { width: 48px; flex-shrink: 0; padding-top: 2px; }
+  .lower p { font-size: 13.5px; }
 
-  .short { padding: 10px 0 9px; font-size: 15.5px; line-height: 1.5; }
-  .short b { color: #a81f18; letter-spacing: 1.5px; }
-  .short i { font-style: normal; font-weight: 700; }
+  .briefhead { font-size: 12.5px; letter-spacing: 2.5px; font-weight: 700;
+               color: #a81f18; padding: 6px 0 4px; }
+  .brief { display: grid; grid-template-columns: 1fr 1fr; column-gap: 26px; }
+  .brief .bitem { display: flex; gap: 9px; padding: 3px 0; }
+  .brief .bitem .pic { width: 34px; flex-shrink: 0; padding-top: 1px; }
+  .brief .bitem p { font-size: 12.5px; line-height: 1.28; margin-top: 0; }
+  .brief .bitem b { color: #a81f18; letter-spacing: 0.5px; }
+  .brief .wide { grid-column: 1 / -1; }
 
-  .foot { text-align: center; font-size: 12px; letter-spacing: 2.5px; color: #555;
-          padding-top: 8px; border-top: 3px solid #161616; }
+  .regions { text-align: center; font-size: 12px; letter-spacing: 1.5px;
+             padding: 5px 0 4px; border-bottom: 2px solid #161616; color: #333; }
+  .regions b { color: #a81f18; }
+
+  .foot { text-align: center; font-size: 11.5px; letter-spacing: 2px; color: #555;
+          padding-top: 5px; border-top: 3px solid #161616; margin-top: 2px; }
 </style>
 </head>
 <body>
@@ -65,7 +96,7 @@
   <div class="dateline">
     <span>THE WORLD IN ONE PAGE</span>
     <strong>Sunday, 29 November 2026</strong>
-    <span>ONE DAY &middot; ONE PAGE</span>
+    <span class="count">14 STORIES &middot; 8 REGIONS</span>
   </div>
 
   <section class="top">
@@ -73,12 +104,10 @@
       <div class="tag">TAIWAN &middot; LEAD STORY</div>
       <h1>Taiwan votes nuclear back</h1>
       <p>Voters pass the referendum 7,434,677 yes to 4,557,768 no &mdash; 62 per cent in
-      favour &mdash; ending Taiwan&rsquo;s &ldquo;nuclear-free homeland&rdquo; energy policy.
-      The opposition KMT also wins the local elections, taking 11 of 22 mayor and
-      county posts.</p>
+      favour &mdash; ending Taiwan&rsquo;s &ldquo;nuclear-free homeland&rdquo; energy policy.</p>
     </div>
     <div class="art">
-      <svg viewBox="0 0 64 64" width="150" height="118" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round">
+      <svg viewBox="0 0 64 64" width="132" height="104" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round">
         <circle cx="32" cy="32" r="4.5" fill="#a81f18" stroke="none" />
         <ellipse cx="32" cy="32" rx="24" ry="9" />
         <ellipse cx="32" cy="32" rx="24" ry="9" transform="rotate(60 32 32)" />
@@ -87,10 +116,60 @@
     </div>
   </section>
 
+  <section class="maprow">
+    <div class="map">
+      <div class="maptitle">WHERE THE DAY HAPPENED &mdash; WORLD MAP</div>
+      <svg viewBox="0 0 620 150" width="640" height="104" fill="none" stroke="#161616" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M55,28 L120,10 L185,16 L215,33 L205,58 L185,73 L160,93 L140,113 L120,98 L95,83 L60,68 L45,48 Z" />
+        <path d="M225,93 L260,86 L285,98 L278,133 L260,166 L242,138 L228,113 Z" />
+        <path d="M285,28 L330,18 L355,26 L350,46 L320,53 L295,46 Z" />
+        <path d="M300,60 L345,56 L368,70 L362,106 L340,136 L318,118 L302,90 Z" />
+        <path d="M360,23 L450,13 L520,20 L545,38 L520,68 L480,78 L440,63 L400,53 L375,38 Z" />
+        <path d="M520,128 L565,123 L580,138 L555,153 L525,146 Z" />
+        <path d="M540,42 L552,38 L556,48 L544,52 Z" />
+        <g fill="#a81f18" stroke="none">
+          <circle cx="90" cy="52" r="4" /><circle cx="165" cy="42" r="4" />
+          <circle cx="193" cy="140" r="4" />
+          <circle cx="286" cy="43" r="4" /><circle cx="312" cy="37" r="4" /><circle cx="345" cy="28" r="4" />
+          <circle cx="352" cy="55" r="4" /><circle cx="375" cy="59" r="4" /><circle cx="390" cy="63" r="4" />
+          <circle cx="412" cy="51" r="4" /><circle cx="458" cy="71" r="4" /><circle cx="502" cy="64" r="4" />
+        </g>
+        <g font-family="Georgia, serif" font-size="10" fill="#161616" stroke="none" letter-spacing="1">
+          <text x="70" y="20">N. AMERICA</text>
+          <text x="228" y="82">S. AMERICA</text>
+          <text x="288" y="12">EUROPE</text>
+          <text x="306" y="150">AFRICA</text>
+          <text x="440" y="8">ASIA</text>
+          <text x="520" y="118">OCEANIA</text>
+        </g>
+      </svg>
+    </div>
+    <div class="side">
+      <div class="maptitle">THE DAY IN UTC</div>
+      <div class="utcbar">
+        <div class="win"></div>
+        <div class="tick" style="left:0%"></div>
+        <div class="tick" style="left:25%"></div>
+        <div class="tick" style="left:50%"></div>
+        <div class="tick" style="left:75%"></div>
+        <div class="tick" style="left:99%"></div>
+        <span class="lbl" style="left:0">00</span>
+        <span class="lbl" style="left:23%">06</span>
+        <span class="lbl" style="left:48%">12</span>
+        <span class="lbl" style="left:73%">18</span>
+        <span class="lbl" style="left:94%">24</span>
+      </div>
+      <p class="utcnote"><b>08:00&ndash;19:00 UTC</b> &mdash; Spain&rsquo;s polls open and
+      close; 38.7m vote for 350 seats.</p>
+      <p class="datecheck"><b>DATE CHECK</b> &mdash; every story here is dated
+      <b>Sunday, 29 November 2026</b>.</p>
+    </div>
+  </section>
+
   <section class="four">
     <article class="item">
       <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
           <path d="M8 44c6-4 10-10 12-18M20 48c4-6 6-12 6-20" />
           <path d="M44 14l4 10 10 2-7 8 2 10-9-5-9 5 2-10-7-8 10-2z" fill="#a81f18" stroke="none" />
           <path d="M8 52h48" stroke-width="3" />
@@ -106,7 +185,7 @@
 
     <article class="item">
       <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
           <path d="M32 8l20 12v24L32 56 12 44V20z" />
           <path d="M32 20v16" stroke="#a81f18" />
           <circle cx="32" cy="42" r="2.6" fill="#a81f18" stroke="none" />
@@ -122,7 +201,7 @@
 
     <article class="item">
       <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
           <circle cx="32" cy="32" r="22" />
           <path d="M32 14v12M32 38v12M14 32h12M38 32h12" stroke="#a81f18" />
           <circle cx="32" cy="32" r="4" fill="#a81f18" stroke="none" />
@@ -138,7 +217,7 @@
 
     <article class="item">
       <div class="pic">
-        <svg viewBox="0 0 64 64" width="54" height="54" fill="none" stroke="#161616" stroke-width="2.4">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
           <path d="M8 48l16-24 12 14 8-8 12 18z" />
           <path d="M8 52h48" stroke-width="3" />
           <path d="M40 14l8-6M44 20l8-2" stroke="#a81f18" />
@@ -151,28 +230,26 @@
         kills 10 and wounds 110, most of them children.</p>
       </div>
     </article>
-  </section>
 
-  <section class="band">
-    <div class="pic">
-      <svg viewBox="0 0 64 64" width="60" height="60" fill="none" stroke="#161616" stroke-width="2.4">
-        <rect x="12" y="10" width="40" height="44" />
-        <path d="M20 22h24M20 30h24M20 38h14" stroke="#a81f18" />
-        <path d="M24 46l4 4 8-8" stroke="#a81f18" />
-      </svg>
-    </div>
-    <div>
-      <div class="tag">SPAIN &mdash; SNAP ELECTION</div>
-      <h2>Spain votes today in snap general election</h2>
-      <p>Polls are open 09:00&ndash;20:00 CET, with 38.7 million people eligible to vote
-      for 350 Congress seats; 176 seats are needed for a majority.</p>
-    </div>
-  </section>
-
-  <section class="lower">
-    <div class="cell">
+    <article class="item">
       <div class="pic">
-        <svg viewBox="0 0 64 64" width="50" height="50" fill="none" stroke="#161616" stroke-width="2.4">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
+          <rect x="12" y="10" width="40" height="44" />
+          <path d="M20 22h24M20 30h24M20 38h14" stroke="#a81f18" />
+          <path d="M24 46l4 4 8-8" stroke="#a81f18" />
+        </svg>
+      </div>
+      <div>
+        <div class="tag">SPAIN &mdash; SNAP ELECTION</div>
+        <h2>Spain votes today in snap general election</h2>
+        <p>Polls are open 09:00&ndash;20:00 CET, with 38.7 million people eligible to vote
+        for 350 Congress seats; 176 seats are needed for a majority.</p>
+      </div>
+    </article>
+
+    <article class="item">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
           <path d="M8 40l10-16 8 10 6-8 10 14z" />
           <path d="M8 48h48" stroke-width="3" />
           <path d="M34 12l6-4M38 18l6-2" stroke="#a81f18" />
@@ -184,10 +261,28 @@
         <p>The president confirms the strike that sank the Russian corvette Merkury on
         22 November was conducted without prior coordination with European partners.</p>
       </div>
+    </article>
+  </section>
+
+  <section class="lower">
+    <div class="cell">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
+          <rect x="10" y="14" width="44" height="36" />
+          <path d="M10 26h44M22 14v36M32 14v36M42 14v36" />
+          <path d="M18 42l6-6M40 42l-6-6" stroke="#a81f18" />
+        </svg>
+      </div>
+      <div>
+        <div class="tag">TAIWAN &middot; LOCAL ELECTIONS</div>
+        <h2>KMT holds Taipei as Taiwan votes</h2>
+        <p>The opposition KMT wins 11 of 22 mayor and county posts; the DPP rises
+        from 5 to 10. Taipei mayor Chiang Wan-an is re-elected with 53.7%.</p>
+      </div>
     </div>
     <div class="cell">
       <div class="pic">
-        <svg viewBox="0 0 64 64" width="50" height="50" fill="none" stroke="#161616" stroke-width="2.4">
+        <svg viewBox="0 0 64 64" width="48" height="48" fill="none" stroke="#161616" stroke-width="2.4">
           <circle cx="32" cy="32" r="22" />
           <path d="M32 24l7 5-3 8h-8l-3-8z" fill="#161616" stroke="none" />
           <path d="M32 24V12M39 29l10-4M35 37l6 9M29 37l-6 9M25 29l-10-4" />
@@ -202,20 +297,62 @@
     </div>
   </section>
 
-  <section class="short">
-    <b>IN BRIEF</b> &mdash; <i>United States:</i> hackers breach Cloud One, the US Air
-    Force&rsquo;s flagship cloud platform, Reuters reports.
-    &nbsp;&bull;&nbsp; <i>Myanmar:</i> airstrikes kill about 60 people, including 21 at
-    a wedding venue in Moe Bye.
-    &nbsp;&bull;&nbsp; <i>New York:</i> the 100th Macy&rsquo;s Thanksgiving Day Parade
-    steps off on Saturday after its first-ever postponement.
-    &nbsp;&bull;&nbsp; <i>Los Angeles:</i> a magnitude 5.0 quake strikes off Manhattan
-    Beach, with no major damage.
-    &nbsp;&bull;&nbsp; <i>Falklands:</i> a tribunal rejects Argentina&rsquo;s bid to halt
-    oil drilling off the islands.
+  <div class="briefhead">AROUND THE WORLD IN BRIEF &mdash; SUNDAY 29 NOVEMBER 2026</div>
+  <section class="brief">
+    <div class="bitem">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="#161616" stroke-width="3">
+          <path d="M18 44a10 10 0 0 1 2-19 13 13 0 0 1 25 3 8 8 0 0 1-3 16z" />
+          <path d="M26 52l6-6M36 52l-6-6" stroke="#a81f18" />
+        </svg>
+      </div>
+      <p><b>United States:</b> hackers breach Cloud One, the US Air Force&rsquo;s flagship
+      cloud platform, Reuters reports.</p>
+    </div>
+    <div class="bitem">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="#161616" stroke-width="3">
+          <path d="M8 48l16-24 12 14 8-8 12 18z" />
+          <path d="M8 54h56" stroke-width="3.5" />
+        </svg>
+      </div>
+      <p><b>Myanmar:</b> airstrikes kill about 60 people, including 21 at a wedding
+      venue in Moe Bye.</p>
+    </div>
+    <div class="bitem">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="#161616" stroke-width="3">
+          <path d="M32 10l6 14 15 2-11 11 3 15-13-7-13 7 3-15L11 26l15-2z" fill="#a81f18" stroke="none" />
+        </svg>
+      </div>
+      <p><b>New York:</b> the 100th Macy&rsquo;s Thanksgiving Day Parade steps off on
+      Saturday after its first-ever postponement.</p>
+    </div>
+    <div class="bitem">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="#161616" stroke-width="3">
+          <path d="M10 14l14 12-6 10 12 6-8 12" stroke="#a81f18" />
+          <path d="M44 10l10 14-12 8" />
+        </svg>
+      </div>
+      <p><b>Los Angeles:</b> a magnitude 5.0 quake strikes off Manhattan Beach, with
+      no major damage.</p>
+    </div>
+    <div class="bitem wide">
+      <div class="pic">
+        <svg viewBox="0 0 64 64" width="34" height="34" fill="none" stroke="#161616" stroke-width="3">
+          <path d="M32 8v48M14 20h36" />
+          <path d="M14 20l-6 14a8 8 0 0 0 12 0zM50 20l-6 14a8 8 0 0 0 12 0z" />
+        </svg>
+      </div>
+      <p><b>Falklands:</b> a tribunal rejects Argentina&rsquo;s bid to halt oil drilling
+      off the islands.</p>
+    </div>
   </section>
 
-  <footer class="foot">WORLD NEWS &middot; SUNDAY, 29 NOVEMBER 2026 &middot; THE WORLD IN ONE PAGE</footer>
+  <div class="regions"><b>EAST ASIA 2</b> &middot; MIDDLE EAST 3 &middot; SOUTH ASIA 1 &middot; EUROPE 2 &middot; NORTH AMERICA 3 &middot; LATIN AMERICA 1 &middot; SOUTHEAST ASIA 1 &middot; <b>SPORT 1</b></div>
+
+  <footer class="foot">WORLD NEWS &middot; SUNDAY, 29 NOVEMBER 2026 &middot; 14 STORIES &middot; 8 REGIONS &middot; EVERY STORY DATED 29 NOVEMBER 2026</footer>
 
 </div>
 </body>

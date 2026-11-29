@@ -11,9 +11,10 @@ A one-page newspaper front page summing up the world's news of Sunday,
 ## What's in the image
 
 - **Lead — Taiwan:** voters pass the nuclear referendum 7,434,677 yes to
-  4,557,768 no (62%), ending Taiwan's "nuclear-free homeland" energy policy;
-  the opposition KMT also wins the local elections, taking 11 of 22 mayor
-  and county posts.
+  4,557,768 no (62%), ending Taiwan's "nuclear-free homeland" energy policy.
+- **Taiwan — local elections:** the opposition KMT wins 11 of 22 mayor and
+  county posts; the DPP rises from 5 to 10; Taipei mayor Chiang Wan-an is
+  re-elected with 53.7%.
 - **Strait of Hormuz:** two more tankers explode and catch fire after hitting
   mines near Khasab port, Iran's IRGC Navy says.
 - **Kuwait:** two Italian technicians killed by falling debris from intercepted
@@ -40,9 +41,10 @@ A one-page newspaper front page summing up the world's news of Sunday,
 
 The page is drawn programmatically so every word is exact — no AI image
 generator, so no garbled text. `build/page.html` lays out the front page
-(nameplate, lead story, four-story grid, election band, Ukraine/Davis Cup
-strip, in-brief line) and `build/render.mjs` screenshots it at 1024×1024 with
-Playwright to `entry.png`.
+(nameplate, lead story, world map with story dots, UTC timeline and date
+check, six-story grid, KMT/Davis Cup strip, five in-brief items with drawn
+scenes, region counts) and `build/render.mjs` screenshots it at 1024×1024 with
+Playwright to `entry.png`. 14 stories, 8 regions, 15 drawn scenes.
 
 ## Run
 
